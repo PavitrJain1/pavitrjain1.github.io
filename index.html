@@ -1,159 +1,130 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pavitr Jain | Product Management Portfolio</title>
-<meta name="description" content="Pavitr Jain, B.Tech student at IIT (ISM) Dhanbad. Product management case studies in fintech, insurance and consumer apps, with research, trade-offs and metrics.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f2eb">
+<title>Pavitr Jain — Product, Strategy & Curiosity</title>
+<meta name="description" content="Pavitr Jain, Mechanical Engineering at IIT (ISM) Dhanbad. Product strategy, user research, fintech and growth.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f7f6f2;--sf:#eeeee8;--ink:#202522;--mute:#68716b;--line:#d9ddd5;--acc:#315f50;--on:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 "Geist",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:4px}
-.w{max-width:1280px;margin:0 auto;padding:0 5.2vw}
-.bar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--acc);transform:scaleX(0);transform-origin:0 50%;z-index:60}
-@supports (animation-timeline:scroll()){.bar{animation:g linear both;animation-timeline:scroll(root)}}@keyframes g{to{transform:scaleX(1)}}
-header.nav{position:sticky;top:0;z-index:50;background:rgba(247,246,242,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav .w{display:flex;justify-content:space-between;align-items:center;height:78px}.logo{font-weight:600;font-size:25px;letter-spacing:-.07em;text-decoration:none}
-.nav ul{display:flex;gap:clamp(18px,3vw,42px);list-style:none;margin:0;padding:0;font-size:14px}.nav ul a{text-decoration:none;white-space:nowrap}.nav ul a:hover{color:var(--acc)}
-h1,h2,h3{margin:0;line-height:1.04;letter-spacing:-.055em;font-weight:500}.eb{font-size:11px;letter-spacing:.17em;text-transform:uppercase;color:var(--mute);margin:0 0 24px}
-.hero{display:grid;grid-template-columns:minmax(0,.92fr) minmax(340px,1.08fr) minmax(210px,.7fr);gap:clamp(22px,3vw,48px);align-items:center;padding:54px 0 66px;min-height:min(790px,calc(100svh - 78px))}
-.hero .l{padding:24px 0 42px}.hero h1{font-size:clamp(48px,6.4vw,88px);font-weight:500;line-height:.98;max-width:7ch}.hero h1 em{font-style:normal;color:var(--acc)}
-.lk{display:block;width:max-content;margin-top:23px;padding-bottom:4px;border-bottom:1px solid var(--ink);text-decoration:none;transition:color .25s,border-color .25s}.lk:hover{color:var(--acc);border-color:var(--acc)}
-
-/* Border-Free Chroma-Key Style Portrait */
-.ph{align-self:stretch;background:transparent;overflow:visible;display:grid;place-items:end center;margin:0;position:relative;perspective:1000px;opacity:0;animation:portraitEntrance 1.2s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:.15s}
-.ph img{width:auto;height:auto;max-width:100%;max-height:650px;object-fit:contain;object-position:center bottom;filter:grayscale(1);display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1);opacity:0;animation:imageFadeIn .8s forwards;animation-delay:.4s}
-.ph:hover img{transform:scale(1.06) rotateY(-4deg) translateY(-8px)}
-@keyframes portraitEntrance{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
-@keyframes imageFadeIn{from{opacity:0}to{opacity:1}}
-
-.hero .r{align-self:center;font-size:16px;padding:10px 0}.hero .r p{margin:0 0 24px}.hero .r .m{color:var(--acc);font-size:10px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;border-top:1px solid var(--line);padding-top:20px;margin-top:26px}
-.q{font-family:Georgia,serif;font-style:italic;font-size:clamp(19px,2vw,24px);color:var(--mute);line-height:1.4;margin-top:32px!important}
-section.s{padding:112px 0;border-top:1px solid var(--line)}h2{font-size:clamp(38px,5.4vw,68px);max-width:14ch;margin-bottom:32px}.lead{max-width:64ch;color:var(--mute);margin:0 0 42px;font-size:18px}
-.box{background:var(--sf);padding:32px}.edu{display:grid;grid-template-columns:170px 1fr;gap:20px;align-items:baseline}.edu .eb{margin:0}.tk{padding-top:40px}.tk p{margin:0 0 10px;font-size:17px}.tk .eb{margin:0 0 18px}
-.xp{display:grid;grid-template-columns:.85fr 1.4fr;gap:clamp(24px,5vw,72px);margin-bottom:16px}.xp h3{font-size:clamp(28px,3.2vw,42px);margin:14px 0}.xp p{margin:0 0 16px}.xp .mt{color:var(--mute);margin:0;font-size:14px}
-.case{padding:58px 0;border-top:1px solid var(--line)}.case h3{font-size:clamp(32px,4.6vw,58px);max-width:18ch;margin-bottom:14px}.meta{font-size:12px;letter-spacing:.07em;color:var(--mute);margin:0 0 32px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,68px);margin-bottom:28px}.two h4,.ns span{margin:0 0 10px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);font-weight:600}.two p{margin:0}
-.ns{background:var(--sf);padding:24px 30px;margin-bottom:18px;border-left:3px solid var(--acc)}.ns span{display:block;color:var(--acc)}.ns b{font-size:clamp(20px,2.4vw,29px);font-weight:500;letter-spacing:-.03em}.note{color:var(--mute);margin:0 0 22px;font-size:14px}
-.slides{display:none;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;margin-bottom:18px}.slides a{flex:0 0 min(520px,80%);scroll-snap-align:start;border:1px solid var(--line);overflow:hidden;transition:transform .3s}.slides a:hover{transform:translateY(-4px)}.slides img{display:block;width:100%}
-.more{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}.card{display:flex;flex-direction:column;background:var(--sf);padding:28px;border:1px solid transparent;transition:transform .3s,border-color .3s}.card:hover{transform:translateY(-4px);border-color:var(--acc)}
-.card h3{font-size:23px;margin-bottom:14px;line-height:1.15}.card p{margin:0 0 24px;color:var(--mute);font-size:15px;line-height:1.6;flex:1}.card .lk{margin-top:0;font-size:14px}
-.ct{display:flex;gap:14px 24px;flex-wrap:wrap;align-items:center;margin-top:34px}.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 23px;background:var(--acc);color:var(--on);font:500 15px "Geist",sans-serif;text-decoration:none;border:1px solid var(--acc);cursor:pointer;white-space:nowrap}.btn span{transition:transform .3s}.btn:hover span{transform:translateX(5px)}.ct .lk{margin:0}
-footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute);font-size:10px;letter-spacing:.15em;text-transform:uppercase}
-.js .rv{opacity:0;transform:translateY(16px);transition:opacity .65s,transform .65s}.js .rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:no-preference){.hero .l>*,.hero .r>*{opacity:0;animation:u .75s cubic-bezier(.16,1,.3,1) forwards}.hero .l>*:nth-child(2){animation-delay:.08s}.hero .l>*:nth-child(3){animation-delay:.16s}.hero .l>*:nth-child(4){animation-delay:.24s}.hero .r>*{animation-delay:.3s}}@keyframes u{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}.bar{display:none}}
-@media(max-width:1050px){.hero{grid-template-columns:minmax(0,.9fr) minmax(300px,1.1fr);gap:30px;min-height:0;padding-top:42px}.hero .r{grid-column:1/-1;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:22px;align-items:start;padding:12px 0 0}.hero .r p{margin:0}.hero .r .m{margin:0;padding-top:0;border-top:0}.q{margin:0!important}}
-@media(max-width:700px){.w{padding:0 22px}.nav .w{height:68px}.logo{font-size:22px}.nav ul{gap:14px;font-size:12px}.nav ul li:nth-child(2){display:none}.hero{grid-template-columns:1fr;gap:24px;padding:48px 0 54px}.hero .l{padding:0}.hero h1{font-size:clamp(54px,15vw,82px);max-width:8ch}.ph{grid-row:2}.hero .r{grid-column:auto;display:block;padding:0}.hero .r p{margin-bottom:18px}.hero .r .m{border-top:1px solid var(--line);padding-top:16px;margin-top:20px}.q{margin-top:20px!important}section.s{padding:76px 0}h2{font-size:clamp(38px,11vw,56px)}.lead{font-size:16px}.edu,.xp,.two,.more{grid-template-columns:1fr;gap:20px}.box{padding:24px}.xp h3{margin:8px 0}.case{padding:42px 0}.ns{padding:22px}.more{gap:12px}.ct{gap:18px}.ct .lk{font-size:14px}}
+:root{--paper:#f5f2eb;--surface:#ebe7dd;--ink:#24251f;--muted:#77776d;--line:#d9d3c7;--accent:#7c493d;--accent2:#a17b62;--white:#fffefa;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.wrap{width:min(1160px,calc(100% - 64px));margin:auto}.topline{height:3px;background:var(--accent)}
+header{position:sticky;top:0;z-index:10;background:rgba(245,242,235,.9);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:20px;font-weight:700;letter-spacing:-.08em;text-decoration:none}.navlinks{display:flex;gap:30px;font-size:13px}.navlinks a{text-decoration:none;color:var(--muted)}.navlinks a:hover{color:var(--accent)}
+.hero{min-height:680px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;padding:62px 0 70px;position:relative}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:10px;font-weight:700;color:var(--accent);margin:0 0 22px}
+h1,h2,h3,p{margin-top:0}h1{font:500 clamp(52px,7vw,92px)/1.02 var(--serif);letter-spacing:-.055em;max-width:720px;margin-bottom:24px}h1 em{color:var(--accent);font-weight:500}
+.intro{font-size:17px;max-width:570px;color:#55564e;margin-bottom:30px}.actions{display:flex;gap:22px;align-items:center;flex-wrap:wrap}.button{display:inline-flex;background:var(--ink);color:var(--white);padding:13px 20px;text-decoration:none;font-size:13px;letter-spacing:.02em;border:1px solid var(--ink);transition:.25s}.button:hover{background:var(--accent);border-color:var(--accent)}.textlink{font-size:13px;text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:4px}
+.photo{height:590px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;position:relative}.photo:before{content:"";position:absolute;width:min(88%,440px);aspect-ratio:1;border-radius:50%;background:#e8e2d7;bottom:26px;left:50%;transform:translateX(-50%)}.photo img{position:relative;z-index:1;max-height:100%;max-width:100%;width:auto;object-fit:contain;object-position:center bottom;filter:grayscale(1);mix-blend-mode:multiply}
+.award{display:flex;align-items:center;gap:14px;border-top:1px solid var(--line);padding-top:20px;margin-top:36px;max-width:510px}.award .num{font:500 35px var(--serif);color:var(--accent)}.award small{display:block;color:var(--muted);font-size:11px;letter-spacing:.06em;text-transform:uppercase}.award strong{font-size:13px;font-weight:600}
+section{padding:94px 0;border-top:1px solid var(--line)}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}.sectionhead .eyebrow{margin-bottom:12px}h2{font:500 clamp(38px,5vw,60px)/1.08 var(--serif);letter-spacing:-.04em;margin:0} .sectionnote{max-width:360px;color:var(--muted);font-size:13px;margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.stat{padding:24px 28px 24px 0}.stat+.stat{border-left:1px solid var(--line);padding-left:28px}.stat b{font:500 31px var(--serif);display:block;color:var(--accent)}.stat span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.timeline{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.role{padding:27px;background:var(--surface)}.role .date{font-size:10px;text-transform:uppercase;letter-spacing:.13em;color:var(--accent)}.role h3{font:500 27px var(--serif);margin:10px 0 3px}.role .where{font-size:12px;color:var(--muted);margin-bottom:16px}.role p:last-child{margin-bottom:0;font-size:14px}
+.projects{display:grid;gap:0}.project{display:grid;grid-template-columns:70px minmax(0,1fr) minmax(190px,.55fr);gap:25px;padding:34px 0;border-top:1px solid var(--line);align-items:start}.project:last-child{border-bottom:1px solid var(--line)}.projectno{font:500 23px var(--serif);color:var(--accent)}.project h3{font:500 clamp(24px,3vw,36px)/1.15 var(--serif);margin:0 0 9px}.project .tag{font-size:10px;text-transform:uppercase;letter-spacing:.13em;color:var(--muted);margin-bottom:12px}.project .summary{font-size:14px;color:#5d5d55;max-width:620px;margin:0}
+.projectaside{display:flex;flex-direction:column;align-items:flex-start;gap:10px}.projectaside .result{font-size:11px;color:var(--accent);letter-spacing:.06em;text-transform:uppercase}.project details{grid-column:2/4;margin-top:2px}.project summary{list-style:none;cursor:pointer;font-size:12px;border-bottom:1px solid var(--accent);display:inline-block;padding-bottom:4px;color:var(--accent)}.project summary::-webkit-details-marker{display:none}.detail{margin-top:18px;padding:22px 24px;background:var(--surface);display:grid;grid-template-columns:1fr 1fr;gap:22px}.detail h4{font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:0 0 8px}.detail p{font-size:13px;color:#595a52;margin:0}.detail .deliverable{grid-column:1/-1;padding-top:15px;border-top:1px solid var(--line);display:flex;gap:12px;flex-wrap:wrap}.detail a{font-size:12px;text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:3px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.skill{padding:23px;background:var(--surface)}.skill h3{font:500 22px var(--serif);margin-bottom:12px}.skill p{font-size:13px;color:#5b5c53;margin:0}
+.contact{display:flex;justify-content:space-between;align-items:end;gap:40px}.contact p{color:var(--muted);font-size:14px;max-width:440px;margin:14px 0 0}.contactlinks{display:flex;gap:18px;flex-wrap:wrap}.contactlinks a{font-size:13px;text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:4px}
+footer{padding:24px 0;color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase;display:flex;justify-content:space-between}
+@media(max-width:800px){.wrap{width:min(100% - 40px,620px)}.hero{grid-template-columns:1fr;gap:12px;padding-top:54px;min-height:0}.photo{height:440px;grid-row:1}.hero-copy{grid-row:2}.photo:before{width:350px}.sectionhead{display:block}.sectionnote{margin-top:14px}.project{grid-template-columns:42px 1fr}.projectaside{grid-column:2;flex-direction:row;flex-wrap:wrap}.project details{grid-column:2}.timeline,.skills{grid-template-columns:1fr}.contact{display:block}.contactlinks{margin-top:28px}}
+@media(max-width:520px){.wrap{width:calc(100% - 36px)}nav{height:66px}.navlinks{gap:14px;font-size:11px}.navlinks a:nth-child(2){display:none}.photo{height:370px}.award{margin-top:26px}.stats{grid-template-columns:1fr}.stat,.stat+.stat{border-left:0;padding:16px 0;border-bottom:1px solid var(--line)}.stat:last-child{border-bottom:0}section{padding:68px 0}.project{gap:14px;padding:26px 0}.detail{grid-template-columns:1fr;padding:19px}.detail .deliverable{grid-column:auto}footer{display:block}footer span{display:block;margin-top:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
-<div class="bar" aria-hidden="true"></div>
-<header class="nav"><div class="w"><a class="logo" href="#top">PAVITR.</a>
-<ul><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Let’s talk</a></li></ul></div></header>
+<div class="topline"></div>
+<header><nav class="wrap"><a class="brand" href="#home">PAVITR.</a><div class="navlinks"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav></header>
+<main>
+<div class="wrap hero" id="home">
+  <div class="photo"><img src="assets/portrait.png" alt="Black-and-white portrait of Pavitr Jain"></div>
+  <div class="hero-copy">
+    <p class="eyebrow">Product · Strategy · Curiosity</p>
+    <h1>I build products by understanding people, questioning assumptions, and turning ideas into <em>experiences that matter.</em></h1>
+    <p class="intro">Pavitr Jain · Mechanical Engineering @ IIT (ISM) Dhanbad · Product Management, Strategy &amp; Growth.</p>
+    <div class="actions"><a class="button" href="#work">Explore selected work ↗</a><a class="textlink" href="Pavitr-Jain-Resume.pdf" target="_blank" rel="noopener">View résumé</a></div>
+    <div class="award"><span class="num">03</span><div><strong>3rd Place Nationwide · Prodyssey ’26</strong><small>2nd Runner-Up · IIM Indore · 1,000+ teams</small></div></div>
+  </div>
+</div>
 
-<main id="top"><div class="w">
-<div class="hero">
-<div class="l"><p class="eb">Product / Strategy / Curiosity</p><h1>Aspiring <em>Product</em> Manager</h1>
-<a class="lk" href="#projects">Explore my work</a><a class="lk" href="RedefinedResume2.pdf" target="_blank" rel="noopener">View resume</a></div>
-<figure class="ph" style="margin:0"><img src="photo.png" alt="Portrait of Pavitr Jain"></figure>
-<div class="r"><p>I’m Pavitr Jain, a second-year student at IIT (ISM) Dhanbad. I explore product strategy, user problems, and ideas that make everyday experiences better.</p>
-<p><a href="mailto:pavitrjain05@gmail.com">pavitrjain05@gmail.com</a></p>
-<p class="m">Available for PM internships</p><p class="q">“Better products begin with better questions.”</p></div>
-</div></div>
-
-<section class="s" id="about"><div class="w">
-<p class="eb rv">01 / The person behind the questions</p>
-<h2 class="rv">Engineering by degree. Product by curiosity.</h2>
-<p class="lead rv">I’m Pavitr Jain, a second-year Mechanical Engineering student at IIT (ISM) Dhanbad. I’m drawn to the space between what people need and what products actually deliver, whether that’s building credit for students or giving savers a reason to return.</p>
-<div class="box edu rv"><p class="eb">Education</p><p style="margin:0;font-size:18px">Indian Institute of Technology (ISM), Dhanbad, B.Tech, Mechanical Engineering</p></div>
-<div class="tk rv"><p class="eb">My working toolkit</p><p>Product strategy / User research / Prioritization / GTM / Competitive analysis</p><p>Figma, Excel, SQL, PowerPoint, Canva, MATLAB, Simulink, Statistics, C, SolidWorks, AutoCAD</p></div>
+<section id="work"><div class="wrap">
+  <div class="sectionhead"><div><p class="eyebrow">01 / Selected work</p><h2>Thoughtful work.<br>Clear decisions.</h2></div><p class="sectionnote">A few product and strategy explorations. Each card starts with the idea; open “See more” for the thinking behind it.</p></div>
+  <div class="projects">
+    <article class="project">
+      <div class="projectno">01</div><div><p class="tag">Product strategy · National case competition</p><h3>Prodyssey — Cinnamon &amp; redBus</h3><p class="summary">A national podium finish at IIM Indore. Worked on two product challenges: improving wealth-platform economics and reducing uncertainty in flexible bus ticketing.</p></div>
+      <div class="projectaside"><span class="result">3rd place · 1,000+ teams</span><a class="textlink" href="Prodyssey-2nd-Runner-Up-Certificate.pdf" target="_blank">View certificate ↗</a></div>
+      <details><summary>See more about the case studies</summary><div class="detail">
+        <div><h4>redBus · Semifinal</h4><p>Surveyed 114 users to understand Open Ticket drop-offs. Proposed a side-by-side comparison with regular tickets, clearer validity and refund rules, a ₹100 add-on, and live bus/seat confidence cues.</p></div>
+        <div><h4>Cinnamon · Final</h4><p>Diagnosed the gap between £9,500 current average AUM and £20,000 required AUM. Recommended segment-led acquisition focused on “Upward Movers”, with RICE-ranked channels and unit-economics modelling.</p></div>
+        <div class="deliverable"><a href="Prodyssey-Case-Study.pdf" target="_blank">Open full Prodyssey deck ↗</a><a href="Prodyssey-2nd-Runner-Up-Certificate.pdf" target="_blank">Open award certificate ↗</a></div>
+      </div></details>
+    </article>
+    <article class="project">
+      <div class="projectno">02</div><div><p class="tag">Fintech · MVP &amp; risk strategy</p><h3>Project Ascend</h3><p class="summary">A student-first credit MVP designed to help Hyderabad college students build credit history through a controlled, transparent first credit line.</p></div>
+      <div class="projectaside"><span class="result">CaseBlitz ’26 · Finalist</span><a class="textlink" href="CaseBlitz-Project-Ascend.pdf" target="_blank">View deck ↗</a></div>
+      <details><summary>See more about the project</summary><div class="detail">
+        <div><h4>The problem</h4><p>Students with irregular income and no credit history can struggle to access formal credit, while traditional underwriting may not fit their circumstances.</p></div>
+        <div><h4>The product decision</h4><p>Proposed a refundable ₹5,000 deposit-backed starter line through a lending partner, consented cash-flow checks, a spending cap, clear cost disclosure and repayment reminders. The concept does not position Ascend as the lender.</p></div>
+        <div class="deliverable"><a href="CaseBlitz-Project-Ascend.pdf" target="_blank">Open full Ascend presentation ↗</a></div>
+      </div></details>
+    </article>
+    <article class="project">
+      <div class="projectno">03</div><div><p class="tag">Growth · Engagement strategy</p><h3>Jar — From passive saving to meaningful engagement</h3><p class="summary">A home-screen widget and Goal Progress Engine to make small round-off savings visible and give users a reason to return.</p></div>
+      <div class="projectaside"><span class="result">CaseBlitz ’26 · Round 1</span><a class="textlink" href="Jar-Engagement-Case-Study.pdf" target="_blank">View deck ↗</a></div>
+      <details><summary>See more about the project</summary><div class="detail">
+        <div><h4>The problem</h4><p>Once round-off saving is configured, it happens quietly in the background. Users may not see how small amounts accumulate, and have little reason to revisit Jar.</p></div>
+        <div><h4>The product decision</h4><p>Proposed an opt-in, display-only widget with goal progress and saving stories, deep-linked to useful app screens. The recommendation keeps round-off logic unchanged and avoids adding push notifications.</p></div>
+        <div class="deliverable"><a href="Jar-Engagement-Case-Study.pdf" target="_blank">Open full Jar presentation ↗</a></div>
+      </div></details>
+    </article>
+    <article class="project">
+      <div class="projectno">04</div><div><p class="tag">Insurance · Market &amp; product strategy</p><h3>Ditto — The lifetime insurance companion</h3><p class="summary">A strategy proposal to extend Ditto’s trusted insurance advice beyond purchase into claims, renewals and ongoing customer support.</p></div>
+      <div class="projectaside"><span class="result">CaseVerse · Product strategy</span><a class="textlink" href="CaseVerse-Ditto.pdf" target="_blank">View deck ↗</a></div>
+      <details><summary>See more about the project</summary><div class="detail">
+        <div><h4>The problem</h4><p>The case identified a trust gap around claim rejection, mis-selling and lack of support after policy purchase, especially as the insurance market opens to more competition.</p></div>
+        <div><h4>The product decision</h4><p>Proposed a Claim Companion for documentation-to-settlement support, verified customer claim reviews and recommendations based on customer needs rather than commission.</p></div>
+        <div class="deliverable"><a href="CaseVerse-Ditto.pdf" target="_blank">Open full Ditto presentation ↗</a></div>
+      </div></details>
+    </article>
+  </div>
+  <details style="margin-top:28px">
+    <summary style="cursor:pointer;color:var(--accent);font-size:12px;border-bottom:1px solid var(--accent);display:inline-block;padding-bottom:4px">Browse a few more explorations</summary>
+    <div class="skills" style="margin-top:18px">
+      <div class="skill"><h3>Urban Company</h3><p>Retention and repeat-booking strategy, prioritised through RICE.</p></div>
+      <div class="skill"><h3>Canva</h3><p>Pro-mode concept for advanced creative workflows.</p></div>
+      <div class="skill"><h3>Rapido</h3><p>Competitive and user-review analysis of ride-hailing churn.</p></div>
+      <div class="skill"><h3>FitCampus</h3><p>Campus fitness app positioning and go-to-market plan.</p></div>
+      <div class="skill"><h3>Spotify for exam aspirants</h3><p>Audio-first study experience concept for retention.</p></div>
+      <div class="skill"><h3>SHARE IITK · AbhiBot</h3><p>Emotion-aware personal finance concept and campus assistant exploration.</p></div>
+    </div>
+  </details>
 </div></section>
 
-<section class="s" id="experience"><div class="w">
-<p class="eb rv">02 / Learning in the arena</p>
-<h2 class="rv">Turning curiosity into practice.</h2>
-<div class="box xp rv"><div><p class="eb">Feb 2026 to present</p><h3>Product Management Club</h3><p class="mt">Member, IIT (ISM) Dhanbad</p></div>
-<div><p><b>Strategy in context.</b> Authored product strategy and go-to-market case studies on UrbanCompany, Meesho, Rapido, and Canva.</p><p><b>Pressure-tested thinking.</b> Competed in 6+ national-level case competitions, including SHARE IITK, CaseVerse 2.0, and Trilytics ’26. Finalist at CaseBlitz and Prodyssey.</p><p style="margin:0"><b>Beyond the deck.</b> Sourced sponsorship leads for CaseBlitz, the club’s case competition at Concetto, IIT (ISM) Dhanbad’s annual fest.</p></div></div>
-
-<div class="box xp rv"><div><p class="eb">Feb 2026 to present</p><h3>Mechismu Racing Electric</h3><p class="mt">Vehicle Dynamics Engineer, FSAE team</p></div>
-<div><p style="margin:0">Part of a cross-functional team building an electric formula-style race car, analyzing vehicle dynamics, chassis stability, and performance trade-offs.</p></div></div>
+<section id="experience"><div class="wrap">
+  <div class="sectionhead"><div><p class="eyebrow">02 / Experience</p><h2>Learning by doing.</h2></div><p class="sectionnote">A mix of product work, team collaboration and engineering.</p></div>
+  <div class="timeline">
+    <article class="role"><span class="date">Sep – Nov 2026</span><h3>Martian Crown</h3><p class="where">Product &amp; Growth Intern · Remote</p><p>Defined the ICP through 20+ user interviews, shipped multi-resume support, benchmarked 10+ competitors and helped acquire the first 300 organic users through zero-budget GTM.</p></article>
+    <article class="role"><span class="date">Feb 2026 – Present</span><h3>Product Management Club</h3><p class="where">Member · IIT (ISM) Dhanbad</p><p>Authored GTM case studies, competed in 6+ national case competitions and sourced sponsorship leads for CaseBlitz at Concetto.</p></article>
+    <article class="role"><span class="date">Current</span><h3>Mechismu Racing Electric</h3><p class="where">Vehicle Dynamics Engineer · FSAE Team</p><p>Contribute to a cross-functional student racing team, working through vehicle-dynamics and performance trade-offs.</p></article>
+    <article class="role"><span class="date">Jan – May 2026</span><h3>Mechanical Engineering</h3><p class="where">Class Representative · IIT (ISM) Dhanbad</p><p>Represented the Mechanical Engineering branch and supported communication between students and faculty.</p></article>
+  </div>
 </div></section>
 
-<section class="s" id="projects"><div class="w">
-<p class="eb rv">03 / Selected product explorations</p>
-<h2 class="rv">Problems worth solving.</h2>
-<p class="lead rv">Competition case studies and PM tasks, not shipped products. A look at the problem, the product decisions, and the metric I chose to care about.</p>
-<div id="cases"></div>
-<h3 class="rv" style="font-size:clamp(26px,3vw,36px);margin:64px 0 0">More work</h3>
-<div class="more" id="more"></div>
+<section id="about"><div class="wrap">
+  <div class="sectionhead"><div><p class="eyebrow">03 / A little about me</p><h2>Engineering by degree.<br>Product by curiosity.</h2></div><p class="sectionnote">I enjoy getting close to a problem before jumping to a solution — whether that problem lives in a finance app, a customer journey or an engineering system.</p></div>
+  <div class="stats"><div class="stat"><b>20+</b><span>User interviews · Martian Crown</span></div><div class="stat"><b>300</b><span>Organic users acquired</span></div><div class="stat"><b>6+</b><span>National case competitions</span></div></div>
+  <div class="skills" style="margin-top:22px">
+    <div class="skill"><h3>Product &amp; Strategy</h3><p>User research · Product thinking · Prioritisation · Market sizing · GTM · Competitive benchmarking · A/B testing</p></div>
+    <div class="skill"><h3>Data &amp; Analytics</h3><p>SQL · Advanced Excel · Mixpanel · Databricks · Power BI · Tableau · Statistics · Google Sheets</p></div>
+    <div class="skill"><h3>Tools &amp; Engineering</h3><p>Figma · Canva · Notion · Jira · Python (basic) · C · MATLAB · Simulink · SolidWorks · AutoCAD</p></div>
+  </div>
+  <p class="sectionnote" style="margin-top:22px">B.Tech, Mechanical Engineering · IIT (ISM) Dhanbad · Expected 2029</p>
 </div></section>
 
-<section class="s" id="contact"><div class="w">
-<p class="eb rv">04 / The next chapter</p>
-<h2 class="rv">Got a problem worth working on?</h2>
-<p class="lead rv">I’m looking for a product management internship where I can contribute, ask better questions, and learn from people building real products.</p>
-<div class="ct rv"><a class="btn" href="mailto:pavitrjain05@gmail.com">Let’s talk <span aria-hidden="true">&rarr;</span></a>
-<button class="lk" id="cp" type="button" style="background:none;border-width:0 0 1.5px;font:inherit;color:inherit;cursor:pointer">Copy email</button>
-<a class="lk" href="https://www.linkedin.com/in/pavitrjain" target="_blank" rel="noopener">LinkedIn</a><a class="lk" href="https://github.com/PavitrJain1" target="_blank" rel="noopener">GitHub / PavitrJain1</a><a class="lk" href="RedefinedResume2.pdf" target="_blank" rel="noopener">Resume</a></div>
-</div></section>
+<section id="contact"><div class="wrap contact"><div><p class="eyebrow">04 / Contact</p><h2>Let’s make<br>something matter.</h2><p>Open to conversations, collaborations and product management opportunities.</p></div><div class="contactlinks"><a href="mailto:pavitrjain05@gmail.com">Email ↗</a><a href="https://www.linkedin.com/in/pavitrjain" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/PavitrJain1" target="_blank" rel="noopener">GitHub ↗</a><a href="Pavitr-Jain-Resume.pdf" target="_blank" rel="noopener">Résumé ↗</a></div></div></section>
 </main>
-<footer><div class="w">Pavitr Jain / Product &amp; Strategy / 2026</div></footer>
-
-<script>
-document.documentElement.classList.add('js');
-const C=[
-{id:'ascend',n:4,tag:'Fintech MVP',t:'Ascend: credit starts with trust.',m:'CaseBlitz 2026 / Finalist / Team CODE',
-p:'For Gen Z students, getting a first credit line means navigating a system built around a credit history they don’t yet have. Built around Ishaan, a second-year engineering student in Hyderabad with irregular income and no credit history.',
-d:'Target Hyderabad college students. Use a refundable ₹5,000 deposit to unlock a partner-lender credit line, with repayments reported to credit bureaus.',
-ns:'North Star: users with 6 consecutive on-time repayments',
-note:'Two-factor underwriting: deposit for intent, consented bank statements for capacity. Revenue only on on-time repayment.',
-pdf:'https://drive.google.com/file/d/1OehDVeewtd9BUU4DObtfTvuQyYd-s44c/view'},
-{id:'jar',n:4,tag:'Engagement & growth',t:'Jar: a reason to come back.',m:'CaseBlitz 2026 / Round 1 / Team Proxy PM',
-p:'Passive round-off saving gives users little reason to return. I benchmarked Gullak, Paytm, and PhonePe to understand the engagement gap.',
-d:'Proposed a home-screen widget and a Goal Progress Engine to make progress visible and give saving a more meaningful place in the user’s week. Round-off logic stays untouched, and the widget is opt-in.',
-ns:'North Star: Meaningful Weekly Active Savers',
-note:'Target of 2 to 3 meaningful opens a week (an assumed rhythm), with a guardrail that round-off opt-outs stay flat. The model projected a 15.5% revenue uplift in 6 months. This is a case-study estimate, not a measured or shipped-product outcome.',
-pdf:'https://drive.google.com/file/d/1WNcwDKui7H9UF1ZvJ1b4w9t7obNjtrYH/view'},
-{id:'uc',n:4,tag:'Retention & growth',t:'Urban Company: from first booking to lasting habit.',m:'Internal case competition 2026 / IIT (ISM) Dhanbad / PM Team 2',
-p:'UC Plus grew 7.7% year on year against 36% overall revenue growth, and over 50% of users are lost before a second booking (figures from the deck). Many users and professionals also bypass the app after the first service.',
-d:'Four ideas: SmartCare reminders, a TrustScore visibility boost for professionals, humanised support, and a pre-booking expert consult. RICE ranked SmartCare reminders first (85.3) and TrustScore second (61.25), with a phased rollout.',
-ns:'Key metric: nudge-to-booking conversion for reminders',
-note:'The rollout starts narrow, validates the habit loop, then scales what works.',
-pdf:'https://drive.google.com/file/d/1Gj2QKFzb1vSzwCH1ibaoxZsdBRS-YgaP/view'},
-{id:'ditto',n:4,tag:'Insurance strategy',t:'Ditto: stay with customers through every claim.',m:'CaseVerse NIT Rourkela / Team Proxy PM',
-p:'Insurance buyers worry about claim rejection (68%), feel mis-sold (56%), and only 23% trust insurers, according to the deck. Ditto is trusted for advice, but its customer journey ends at purchase.',
-d:'Make Ditto a lifetime partner for the 100% FDI era: a Claim Companion for end-to-end claims support, verified reviews of claim experiences, and recommendations based on what is right for the customer.',
-ns:'Target: NPS of 80+ (vs about 20 today)',
-note:'This is a projection from the deck, not a measured result.',
-pdf:'https://drive.google.com/file/d/1RqlaAaBo4ZMkd3kMl9ONXnwcuF_QMGcK/view'},
-{id:'canva',n:4,tag:'Product strategy',t:'Canva: bridging the pro gap.',m:'Individual case study',
-p:'Professionals still leave Canva for tools like Figma and Adobe when they need precision, because layer control, vector editing and non-destructive edits are limited.',
-d:'Add an optional, AI-adaptive Pro Mode that reveals advanced tools only when needed, plus Fusion Bridge for live PSD, AI and Figma sync, and non-destructive Logic Nodes. Pro Mode ranked first (8.15) on impact and time to market.',
-ns:'Key metric: Pro Mode toggle activation rate',
-note:'The 90-day rollout starts with invite-only pro creators and agencies, then expands to Canva Pro and enterprise.',
-pdf:'https://drive.google.com/file/d/17bLEPNa7Jc3T9SnwSbNfinRXHOSh5YBz/view'}];
-const M=[
-['Rapido: why users switch','Hypothesis: users leave at the first sign of higher prices or longer waits. Research from Reddit and Play Store reviews, a SWOT and market-share data showed it was right but incomplete. Trust, driver behaviour and safety matter too.','https://drive.google.com/file/d/1UmiI3ITnUOriWbGajUDOPgqWDVxYgG91/view'],
-['FitCampus: go-to-market plan','A campus fitness app for hostel students: mess-menu diet guidance, workout partner matching and a live gym crowding view. Includes the ideal customer profile, two personas and key messaging.','https://drive.google.com/file/d/1xc8oDsz04-ZXZRy5cptw5PGAoGFeL9fO/view'],
-['Spotify for exam aspirants','A CIRCLES-framework case on an audio-only study feature, designed around low data and offline use, and aimed at retention rather than direct monetization.','https://drive.google.com/file/d/1Yebqscu1IMU-vJJfgjiEl2mL0OcCa-ls/view'],
-['SHARE IITK: emotion-aware finance','An AI product concept that senses stress or excitement in money decisions and coaches users toward better ones. Covers the tech, go-to-market and responsible AI. Team Alpha Strategists.','https://drive.google.com/file/d/1Fg72ksQVhtlNsKsODmuxEVL8N72bLiLw/view'],
-['AbhiBot: campus assistant concept','A student-portal assistant concept for exams, attendance and campus support, designed as screens inside the college portal.','https://drive.google.com/file/d/1ZShiwU0ZBxIOpYincoH5zQrRYlwuGRPI/view'],
-['Writing for the PM Club','LinkedIn posts on ruthless prioritisation (RICE, MoSCoW, Kano, story mapping) and on how AI is changing PRD writing.','https://drive.google.com/file/d/1ByrnfkzgqucPziEsRPQk_h6NqrzR7H80/view']];
-const cs=document.getElementById('cases');
-C.forEach((c,i)=>{const s=document.createElement('article');s.className='case rv';
-s.innerHTML='<p class="eb">Case 0'+(i+1)+' / '+c.tag+'</p><h3>'+c.t+'</h3><p class="meta">'+c.m+'</p><div class="two"><div><h4>The problem</h4><p>'+c.p+'</p></div><div><h4>The product decision</h4><p>'+c.d+'</p></div></div><div class="ns"><span>'+c.ns.split(':')[0]+'</span><b>'+c.ns.split(':').slice(1).join(':').trim()+'</b></div><p class="note">'+c.note+'</p><div class="slides"></div><a class="lk" href="'+c.pdf+'" target="_blank" rel="noopener">View the full deck (PDF)</a>';
-const st=s.querySelector('.slides');for(let k=1;k<=c.n;k++){const a=document.createElement('a'),im=new Image();im.alt=c.t+' slide '+k;im.loading='lazy';im.src='slides/'+c.id+'-'+k+'.jpg';a.href=im.src;a.target='_blank';a.appendChild(im);im.onload=()=>{st.style.display='flex'};im.onerror=()=>a.remove();st.appendChild(a)}
-cs.appendChild(s)});
-const mo=document.getElementById('more');
-M.forEach(x=>{const d=document.createElement('div');d.className='card rv';d.innerHTML='<h3>'+x[0]+'</h3><p>'+x[1]+'</p><a class="lk" href="'+x[2]+'" target="_blank" rel="noopener">View PDF</a>';mo.appendChild(d)});
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-const b=document.getElementById('cp');b.onclick=()=>navigator.clipboard.writeText('pavitrjain05@gmail.com').then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy email',2000)}).catch(()=>{location.href='mailto:pavitrjain05@gmail.com'});
-</script>
-</body>
-</html>
+<footer class="wrap"><span>Pavitr Jain · Product &amp; Strategy</span><span>Designed with intent · 2026</span></footer>
+</body></html>
